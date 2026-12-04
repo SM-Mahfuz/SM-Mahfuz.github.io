@@ -7,13 +7,14 @@
 <meta name="description" content="S. M. Mahfuz — Electrical and Electronic Engineering, BUET. Research in ferroelectric devices, RF devices, nanofabrication and semiconductor device physics.">
 <meta property="og:title" content="S. M. Mahfuz">
 <meta property="og:description" content="Semiconductor devices · GaN HEMTs for mm-wave · BUET EEE">
-<meta property="og:image" content="https://sm-mahfuz.github.io/img/portrait.webp">
+<meta property="og:image" content="https://sm-mahfuz.github.io/img/portrait.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238a3b12'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23f7f5f0' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>
   (function () {
+    document.documentElement.classList.add('js');
     var t = localStorage.getItem('theme');
     if (t) document.documentElement.dataset.theme = t;
   })();
@@ -241,11 +242,11 @@
   .dots i.on { background: #e8e4dc; }
 
   /* ---------- reveal ---------- */
-  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
-  .reveal.in { opacity: 1; transform: none; }
+  .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .js .reveal.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
-    .reveal { opacity: 1; transform: none; }
+    .js .reveal { opacity: 1; transform: none; }
     html { scroll-behavior: auto; }
   }
 
@@ -305,7 +306,7 @@
         <li style="color:var(--muted)">Dhaka, Bangladesh</li>
       </ul>
     </div>
-    <img class="portrait" src="img/portrait.webp" alt="Portrait of S. M. Mahfuz" width="720" height="720">
+    <img class="portrait" src="img/portrait.jpg" alt="Portrait of S. M. Mahfuz" width="720" height="720">
   </header>
 
   <!-- ===================== RESEARCH ===================== -->
@@ -325,7 +326,7 @@
       </div>
       <figure class="fig">
         <button data-gallery="thesis" data-index="0" aria-label="Enlarge device cross-section">
-          <img src="img/thesis-hemt.webp" alt="Cross-section of the AlGaN/GaN HEMT: SiC substrate, Fe-doped GaN buffer, UID GaN channel with 2DEG, AlN spacer, 21 nm Al0.25Ga0.75N barrier, 3 nm GaN cap, SiNx passivation, 0.2 µm T-gate" width="1000" height="882" loading="lazy">
+          <img src="img/thesis-hemt.jpg" alt="Cross-section of the AlGaN/GaN HEMT: SiC substrate, Fe-doped GaN buffer, UID GaN channel with 2DEG, AlN spacer, 21 nm Al0.25Ga0.75N barrier, 3 nm GaN cap, SiNx passivation, 0.2 µm T-gate" width="1000" height="882" loading="lazy">
           <span class="badge">enlarge ↗</span>
         </button>
         <figcaption>Baseline device: 0.2-µm recessed T-gate on AlGaN/GaN-on-SiC, L<sub>SD</sub> = 2.4 µm, L<sub>GD</sub> = 1.2 µm.</figcaption>
@@ -404,7 +405,7 @@
       <article class="project" data-cat="analog">
         <figure class="fig">
           <button data-gallery="lna" data-index="0" aria-label="Open LNA figures">
-            <img src="img/lna-schematic.webp" alt="Annotated LNA schematic in Cadence Virtuoso" loading="lazy">
+            <img src="img/lna-schematic.jpg" alt="Annotated LNA schematic in Cadence Virtuoso" loading="lazy">
             <span class="badge">4 figures</span>
           </button>
         </figure>
@@ -416,7 +417,7 @@
       <article class="project" data-cat="digital">
         <figure class="fig dark">
           <button data-gallery="tdma" data-index="0" aria-label="Open TDMA scheduler figures">
-            <img src="img/tdma-layout.webp" alt="Routed physical layout of the TDMA scheduler in Cadence Innovus" loading="lazy">
+            <img src="img/tdma-layout.jpg" alt="Routed physical layout of the TDMA scheduler in Cadence Innovus" loading="lazy">
             <span class="badge">5 figures</span>
           </button>
         </figure>
@@ -428,7 +429,7 @@
       <article class="project" data-cat="embedded">
         <figure class="fig">
           <button data-gallery="car" data-index="0" aria-label="Open robotic car figures">
-            <img src="img/car-grid.webp" alt="Arena grid with start, goal and obstacle cells" loading="lazy">
+            <img src="img/car-grid.jpg" alt="Arena grid with start, goal and obstacle cells" loading="lazy">
             <span class="badge">3 figures</span>
           </button>
         </figure>
@@ -440,7 +441,7 @@
       <article class="project" data-cat="digital">
         <figure class="fig">
           <button data-gallery="lock" data-index="0" aria-label="Open smart room security figures">
-            <img src="img/lock-board.webp" alt="Breadboard build of the digital door-lock system" loading="lazy">
+            <img src="img/lock-board.jpg" alt="Breadboard build of the digital door-lock system" loading="lazy">
             <span class="badge">4 figures</span>
           </button>
         </figure>
@@ -532,31 +533,31 @@
   /* ---------- galleries ---------- */
   var G = {
     thesis: { title: 'AlGaN/GaN HEMT · thesis', items: [
-      ['img/thesis-hemt.webp', 'Baseline device cross-section: 0.2-µm recessed T-gate, 21 nm Al0.25Ga0.75N barrier, AlN spacer, UID GaN channel, Fe-doped GaN buffer on SiC.']
+      ['img/thesis-hemt.jpg', 'Baseline device cross-section: 0.2-µm recessed T-gate, 21 nm Al0.25Ga0.75N barrier, AlN spacer, UID GaN channel, Fe-doped GaN buffer on SiC.']
     ]},
     lna: { title: 'Ultra-wideband LNA', items: [
-      ['img/lna-schematic.webp', 'Full schematic in Cadence Virtuoso: input matching and DC block, inductive degeneration, cascode stage, biasing, tank and output matching.'],
-      ['img/lna-topology.webp', 'Core topology: inductively degenerated cascode (M1–M2) with L_G, L_S and an LC load.'],
-      ['img/lna-sparams.webp', 'Simulated S11, S21 and noise figure across frequency.'],
-      ['img/lna-compare.webp', 'Comparison with published sub-GHz LNAs. This work at 680 MHz: 30–38.96 dB gain, NF < 1.71 dB, S11 < −10 dB, 1 V.']
+      ['img/lna-schematic.jpg', 'Full schematic in Cadence Virtuoso: input matching and DC block, inductive degeneration, cascode stage, biasing, tank and output matching.'],
+      ['img/lna-topology.jpg', 'Core topology: inductively degenerated cascode (M1–M2) with L_G, L_S and an LC load.'],
+      ['img/lna-sparams.jpg', 'Simulated S11, S21 and noise figure across frequency.'],
+      ['img/lna-compare.jpg', 'Comparison with published sub-GHz LNAs. This work at 680 MHz: 30–38.96 dB gain, NF < 1.71 dB, S11 < −10 dB, 1 V.']
     ]},
     tdma: { title: 'TDMA scheduler', items: [
-      ['img/tdma-layout.webp', 'Routed layout in Cadence Innovus.'],
-      ['img/tdma-concept.webp', 'Four masters share one data bus, each transmitting in its own time slot.'],
-      ['img/tdma-flow.webp', 'Flow: RTL design, testbench verification, synthesis, physical design.'],
-      ['img/tdma-waveform.webp', 'Simulation waveform for grant sequence 0-1-2-3.'],
-      ['img/tdma-timing.webp', 'Post-route timing summary: zero setup and hold violations.']
+      ['img/tdma-layout.jpg', 'Routed layout in Cadence Innovus.'],
+      ['img/tdma-concept.jpg', 'Four masters share one data bus, each transmitting in its own time slot.'],
+      ['img/tdma-flow.jpg', 'Flow: RTL design, testbench verification, synthesis, physical design.'],
+      ['img/tdma-waveform.jpg', 'Simulation waveform for grant sequence 0-1-2-3.'],
+      ['img/tdma-timing.jpg', 'Post-route timing summary: zero setup and hold violations.']
     ]},
     car: { title: 'Autonomous robotic car', items: [
-      ['img/car-grid.webp', 'Arena as a 6×6 grid: start (green), goal (blue) and obstacles (red).'],
-      ['img/car-map.webp', 'Cell numbering used by the path planner.'],
-      ['img/car-flow.webp', 'Control flow: A* path planning, obstacle check, box pickup, and return to the start node.']
+      ['img/car-grid.jpg', 'Arena as a 6×6 grid: start (green), goal (blue) and obstacles (red).'],
+      ['img/car-map.jpg', 'Cell numbering used by the path planner.'],
+      ['img/car-flow.jpg', 'Control flow: A* path planning, obstacle check, box pickup, and return to the start node.']
     ]},
     lock: { title: 'Smart room security', items: [
-      ['img/lock-board.webp', 'Breadboard build: 555-timer freeze circuit after three wrong attempts, servo driver, servo door lock.'],
-      ['img/lock-block.webp', 'System block diagram.'],
-      ['img/lock-schematic.webp', 'Password input: 74147 encoder, 4015 serial-to-parallel shift register and clock.'],
-      ['img/lock-attempts.webp', 'Wrong-attempt counter: green, yellow, then red on the last try.']
+      ['img/lock-board.jpg', 'Breadboard build: 555-timer freeze circuit after three wrong attempts, servo driver, servo door lock.'],
+      ['img/lock-block.jpg', 'System block diagram.'],
+      ['img/lock-schematic.jpg', 'Password input: 74147 encoder, 4015 serial-to-parallel shift register and clock.'],
+      ['img/lock-attempts.jpg', 'Wrong-attempt counter: green, yellow, then red on the last try.']
     ]}
   };
   var lb = document.getElementById('lb'), img = document.getElementById('lbImg'),
