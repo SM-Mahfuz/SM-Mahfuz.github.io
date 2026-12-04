@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>S. M. Mahfuz</title>
-<meta name="description" content="S. M. Mahfuz — Electrical and Electronic Engineering, BUET. Research in ferroelectric devices, RF devices, nanofabrication and semiconductor device physics.">
+<meta name="description" content="S. M. Mahfuz — Adjunct Lecturer at AUST; B.Sc. in EEE, BUET. Research in ferroelectric devices, RF devices, nanofabrication and semiconductor device physics.">
 <meta property="og:title" content="S. M. Mahfuz">
 <meta property="og:description" content="Semiconductor devices · GaN HEMTs for mm-wave · BUET EEE">
 <meta property="og:image" content="https://sm-mahfuz.github.io/img/portrait.jpg">
@@ -110,8 +110,12 @@
     letter-spacing: -0.025em; line-height: 1.02;
     margin: 0 0 1.1rem;
   }
-  .lede { margin: 0 0 1.5rem; max-width: 34rem; }
-  .lede em { color: var(--muted); }
+  .profile { margin: 0 0 1.6rem; max-width: 36rem; }
+  .profile div { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding: 0.55rem 0; border-top: 1px solid var(--rule); }
+  .profile div:last-child { border-bottom: 1px solid var(--rule); }
+  .profile dt { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); padding-top: 0.3rem; letter-spacing: 0.04em; }
+  .profile dd { margin: 0; line-height: 1.4; }
+  .profile .ab, .profile .muted { color: var(--muted); }
   .links { font-family: var(--mono); font-size: 0.8125rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin: 0; padding: 0; list-style: none; }
   .portrait {
     width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 30%;
@@ -276,11 +280,11 @@
   <div class="nav-in">
     <a class="nav-name" href="#top">S. M. Mahfuz</a>
     <ul class="nav-links">
+      <li><a href="#education">Education</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#publication">Publication</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
     </ul>
     <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
@@ -293,12 +297,11 @@
   <header class="intro">
     <div>
       <h1>S. M. Mahfuz</h1>
-      <p class="lede">
-        Electrical engineer from BUET working on semiconductor devices.
-        My thesis is on AlGaN/GaN HEMTs for mm-wave power amplification.
-        I’m interested in <em>ferroelectric devices, RF devices, nanofabrication</em>
-        and <em>semiconductor device physics</em>.
-      </p>
+      <dl class="profile">
+        <div><dt>Now</dt><dd>Adjunct Lecturer, Ahsanullah University of Science and Technology <span class="ab">(AUST)</span></dd></div>
+        <div><dt>Degree</dt><dd>B.Sc. in Electrical and Electronic Engineering, Bangladesh University of Engineering and Technology <span class="ab">(BUET)</span></dd></div>
+        <div><dt>Interests</dt><dd class="muted">Ferroelectric devices · RF devices · Nanofabrication · Semiconductor device physics</dd></div>
+      </dl>
       <ul class="links">
         <li><a href="mailto:s.m.mahfuz.060@gmail.com">s.m.mahfuz.060@gmail.com</a></li>
         <li><a href="https://www.linkedin.com/in/s-m-mahfuz-38a468393/">LinkedIn</a></li>
@@ -308,6 +311,26 @@
     </div>
     <img class="portrait" src="img/portrait.jpg" alt="Portrait of S. M. Mahfuz" width="720" height="720">
   </header>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education" class="reveal">
+    <h2>Education</h2>
+    <div class="row">
+      <div class="meta">2022 – 2026</div>
+      <div>
+        <h3>Bangladesh University of Engineering and Technology</h3>
+        <p class="sub">B.Sc. in Electrical and Electronic Engineering · Major in Electronics and Photonics</p>
+        <p>CGPA 3.82 / 4.00 &nbsp;·&nbsp; 3.93 / 4.00 over the last 79.5 credit hours</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="meta">Nov 2026</div>
+      <div>
+        <h3>IELTS Academic: 7.5 <span style="color:var(--muted);font-weight:400">(CEFR C1)</span></h3>
+        <p class="sub">Listening 8.0 · Reading 8.0 · Writing 6.5 · Speaking 7.0</p>
+      </div>
+    </div>
+  </section>
 
   <!-- ===================== RESEARCH ===================== -->
   <section id="research" class="reveal">
@@ -469,25 +492,6 @@
     </div>
   </section>
 
-  <!-- ===================== EDUCATION ===================== -->
-  <section id="education" class="reveal">
-    <h2>Education</h2>
-    <div class="row">
-      <div class="meta">2022 – 2026</div>
-      <div>
-        <h3>Bangladesh University of Engineering and Technology</h3>
-        <p class="sub">B.Sc. in Electrical and Electronic Engineering · Major in Electronics and Photonics</p>
-        <p>CGPA 3.82 / 4.00 &nbsp;·&nbsp; 3.93 / 4.00 over the last 79.5 credit hours</p>
-      </div>
-    </div>
-    <div class="row">
-      <div class="meta">Nov 2026</div>
-      <div>
-        <h3>IELTS Academic: 7.5 <span style="color:var(--muted);font-weight:400">(CEFR C1)</span></h3>
-        <p class="sub">Listening 8.0 · Reading 8.0 · Writing 6.5 · Speaking 7.0</p>
-      </div>
-    </div>
-  </section>
 
   <!-- ===================== SKILLS ===================== -->
   <section class="reveal">
