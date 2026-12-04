@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238a3b12'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23f7f5f0' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script>
   (function () {
     document.documentElement.classList.add('js');
@@ -128,12 +128,12 @@
   /* ---------- sections ---------- */
   section { margin-top: 4.5rem; }
   h2 {
-    font-family: var(--mono); font-weight: 500; font-size: 0.75rem;
-    letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+    font-family: var(--mono); font-weight: 600; font-size: 0.9375rem;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink);
     margin: 0 0 1.5rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--rule);
     display: flex; justify-content: space-between;
   }
-  h2 .count { letter-spacing: 0.04em; }
+  h2 .count { letter-spacing: 0.04em; font-weight: 400; font-size: 0.75rem; color: var(--muted); align-self: flex-end; }
   h3 { font-size: 1.1875rem; font-weight: 500; margin: 0; line-height: 1.35; }
   .sub { color: var(--muted); font-style: italic; margin: 0.15rem 0 0; }
   p { margin: 0.5rem 0 0; }
@@ -283,8 +283,8 @@
       <li><a href="#education">Education</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#publication">Publication</a></li>
-      <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
     </ul>
     <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
@@ -319,8 +319,9 @@
       <div class="meta">2022 – 2026</div>
       <div>
         <h3>Bangladesh University of Engineering and Technology</h3>
-        <p class="sub">B.Sc. in Electrical and Electronic Engineering · Major in Electronics and Photonics</p>
-        <p>CGPA 3.82 / 4.00 &nbsp;·&nbsp; 3.93 / 4.00 over the last 79.5 credit hours</p>
+        <p class="sub">B.Sc. in Electrical and Electronic Engineering</p>
+        <p class="sub" style="margin-top:0">Major in Electronics and Photonics</p>
+        <p><b style="font-weight:600">CGPA 3.82 / 4.00</b> <span style="color:var(--muted)">(3.93 / 4.00 over the last 79.5 credit hours)</span></p>
       </div>
     </div>
     <div class="row">
@@ -330,6 +331,17 @@
         <p class="sub">Listening 8.0 · Reading 8.0 · Writing 6.5 · Speaking 7.0</p>
       </div>
     </div>
+  </section>
+
+  <!-- ===================== COURSEWORK ===================== -->
+  <section id="coursework" class="reveal">
+    <h2>Coursework</h2>
+    <dl class="skills">
+      <dt>Device / Electronics</dt>
+      <dd class="chips"><span>Engineering Electromagnetics</span><span>Solid State Devices</span><span>Processing and Fabrication Technology</span><span>Compound Semiconductor Devices</span><span>Optoelectronics</span></dd>
+      <dt>Circuits / Systems</dt>
+      <dd class="chips"><span>Analog Integrated Circuits and Design</span><span>VLSI Circuits and Design</span><span>Digital Electronics</span><span>Microprocessors and Embedded Systems</span><span>Power Electronics</span></dd>
+    </dl>
   </section>
 
   <!-- ===================== RESEARCH ===================== -->
@@ -414,6 +426,23 @@
     </div>
   </section>
 
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience" class="reveal">
+    <h2>Experience</h2>
+    <div class="row">
+      <div class="meta">Jun 2026 – now</div>
+      <div><h3>Adjunct Lecturer</h3><p class="sub">Ahsanullah University of Science and Technology</p></div>
+    </div>
+    <div class="row">
+      <div class="meta">Nov 2025</div>
+      <div>
+        <h3>Intern</h3>
+        <p class="sub">Prime Silicon Technology (BD) Ltd.</p>
+        <p>VLSI physical design in Cadence Innovus and other industry EDA tools; ASIC design flow.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== PROJECTS ===================== -->
   <section id="projects" class="reveal">
     <h2>Projects <span class="count">04</span></h2>
@@ -475,22 +504,6 @@
     </div>
   </section>
 
-  <!-- ===================== EXPERIENCE ===================== -->
-  <section id="experience" class="reveal">
-    <h2>Experience</h2>
-    <div class="row">
-      <div class="meta">Jun 2026 – now</div>
-      <div><h3>Adjunct Lecturer</h3><p class="sub">Ahsanullah University of Science and Technology</p></div>
-    </div>
-    <div class="row">
-      <div class="meta">Nov 2025</div>
-      <div>
-        <h3>Intern</h3>
-        <p class="sub">Prime Silicon Technology (BD) Ltd.</p>
-        <p>VLSI physical design in Cadence Innovus and other industry EDA tools; ASIC design flow.</p>
-      </div>
-    </div>
-  </section>
 
 
   <!-- ===================== SKILLS ===================== -->
@@ -503,8 +516,6 @@
       <dd class="chips"><span>Verilog</span><span>SystemVerilog</span><span>C</span><span>C++</span><span>Python</span><span>MATLAB</span><span>Assembly</span></dd>
       <dt>Hardware</dt>
       <dd class="chips"><span>STM32</span><span>ESP32-CAM</span><span>ESP8266</span><span>Arduino MEGA 2560</span></dd>
-      <dt>Coursework</dt>
-      <dd>Solid State Devices, Compound Semiconductor Devices, Processing and Fabrication Technology, Optoelectronics, Engineering Electromagnetics, Analog IC Design, VLSI Circuits and Design</dd>
     </dl>
   </section>
 
