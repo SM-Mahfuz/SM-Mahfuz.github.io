@@ -130,16 +130,12 @@
   .nav-role { display: none; }
   .nav-links .extra { display: none; }
 
-  /* ---------- nav colour dots (sidebar + phone menu) ---------- */
-  :root { --d1: #5f8fbf; --d2: #6e9f68; --d3: #c08a45; --d4: #c46e63; --d5: #8a7bc0; }
+  /* ---------- nav line marker (sidebar + phone menu) ---------- */
   .nav-links a::before {
-    content: ""; display: none; width: 7px; height: 7px; border-radius: 50%;
-    margin-right: 0.7rem; flex-shrink: 0; background: var(--d1); transition: transform .2s;
+    content: ""; display: none; width: 0.65rem; height: 2px; border-radius: 2px;
+    margin-right: 0.7rem; flex-shrink: 0; background: var(--accent); opacity: .45;
+    transition: width .25s cubic-bezier(.3,.8,.3,1), opacity .2s;
   }
-  .nav-links li:nth-child(5n+2) a::before { background: var(--d2); }
-  .nav-links li:nth-child(5n+3) a::before { background: var(--d3); }
-  .nav-links li:nth-child(5n+4) a::before { background: var(--d4); }
-  .nav-links li:nth-child(5n+5) a::before { background: var(--d5); }
 
   /* ---------- left sidebar on wide screens ---------- */
   @media (min-width: 1100px) {
@@ -165,9 +161,9 @@
     }
     .nav-links a::before { display: block; }
     .nav-links a:hover { color: var(--accent); }
-    .nav-links a:hover::before { transform: scale(1.35); }
+    .nav-links a:hover::before { width: 1.1rem; opacity: 1; }
     .nav-links a.active { text-decoration: none; color: var(--accent); font-weight: 600; }
-    .nav-links a.active::before { transform: scale(1.5); }
+    .nav-links a.active::before { width: 1.5rem; opacity: 1; }
     .theme-btn { margin-top: auto; flex-shrink: 0; }
   }
 
@@ -355,6 +351,7 @@
     nav.open .nav-links li:last-child a { border-bottom: 0; }
     nav.open .nav-links a::before { display: block; }
     nav.open .nav-links a.active { color: var(--accent); font-weight: 600; text-decoration: none; }
+    nav.open .nav-links a.active::before { width: 1.5rem; opacity: 1; }
     nav.open .l1 { transform: translateY(5px) rotate(45deg); }
     nav.open .l2 { opacity: 0; }
     nav.open .l3 { transform: translateY(-5px) rotate(-45deg); }
