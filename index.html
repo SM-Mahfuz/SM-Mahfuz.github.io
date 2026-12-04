@@ -23,7 +23,8 @@
   :root {
     --bg: #f7f5f0;
     --ink: #1c1b19;
-    --muted: #6f6b63;
+    --muted: #6a665e;
+    --ink-2: #3b3833;
     --rule: #dcd8cf;
     --soft: #efece5;
     --accent: #8a3b12;
@@ -33,22 +34,24 @@
     color-scheme: light;
   }
   :root[data-theme="dark"] {
-    --bg: #151413;
-    --ink: #e8e4dc;
-    --muted: #9a958b;
-    --rule: #2f2d2a;
-    --soft: #1e1d1b;
+    --bg: #2a2a29;
+    --ink: #ecebe7;
+    --ink-2: #d2d0ca;
+    --muted: #a8a59e;
+    --rule: #42413e;
+    --soft: #323230;
     --accent: #e0915f;
     --frame: #f3f1ec;
     color-scheme: dark;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #151413;
-      --ink: #e8e4dc;
-      --muted: #9a958b;
-      --rule: #2f2d2a;
-      --soft: #1e1d1b;
+      --bg: #2a2a29;
+      --ink: #ecebe7;
+      --ink-2: #d2d0ca;
+      --muted: #a8a59e;
+      --rule: #42413e;
+      --soft: #323230;
       --accent: #e0915f;
       --frame: #f3f1ec;
       color-scheme: dark;
@@ -144,7 +147,7 @@
   .profile div:last-child { border-bottom: 1px solid var(--rule); }
   .profile dt { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); padding-top: 0.3rem; letter-spacing: 0.04em; }
   .profile dd { margin: 0; line-height: 1.4; }
-  .profile .ab, .profile .muted { color: var(--muted); }
+  .profile .ab, .profile .muted { color: var(--ink-2); }
   .links { font-family: var(--mono); font-size: 0.8125rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin: 0; padding: 0; list-style: none; }
   .portrait {
     width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%;
@@ -164,7 +167,7 @@
   }
   h2 .count { letter-spacing: 0.04em; font-weight: 400; font-size: 0.75rem; color: var(--muted); align-self: flex-end; }
   h3 { font-size: 1.1875rem; font-weight: 500; margin: 0; line-height: 1.35; }
-  .sub { color: var(--muted); font-style: italic; margin: 0.15rem 0 0; }
+  .sub { color: var(--ink-2); font-style: italic; margin: 0.15rem 0 0; }
   p { margin: 0.5rem 0 0; }
   .meta { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
 
@@ -241,7 +244,7 @@
   .project .top .meta { white-space: nowrap; }
   .project p { font-size: 1.0625rem; }
   .project .foot { margin-top: 0.6rem; display: flex; gap: 1rem; font-family: var(--mono); font-size: 0.75rem; }
-  .project .foot button { background: none; border: 0; padding: 0; cursor: pointer; color: var(--muted); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+  .project .foot button { background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
   .project .foot button:hover { color: var(--accent); }
 
   dl.skills { margin: 0; display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.6rem 1.5rem; }
@@ -340,7 +343,7 @@
         <li><a href="mailto:s.m.mahfuz.060@gmail.com">s.m.mahfuz.060@gmail.com</a></li>
         <li><a href="https://www.linkedin.com/in/s-m-mahfuz-38a468393/">LinkedIn</a></li>
         <li><a href="https://github.com/mahfuzprimo2-rgb">GitHub</a></li>
-        <li style="color:var(--muted)">Dhaka, Bangladesh</li>
+        <li style="color:var(--ink-2)">Dhaka, Bangladesh</li>
       </ul>
     </div>
     <img class="portrait" src="img/portrait.jpg" alt="Portrait of S. M. Mahfuz" width="640" height="800">
@@ -355,7 +358,7 @@
         <h3>Bangladesh University of Engineering and Technology</h3>
         <p class="sub">B.Sc. in Electrical and Electronic Engineering</p>
         <p class="sub" style="margin-top:0">Major in Electronics and Photonics</p>
-        <p><b style="font-weight:600">CGPA 3.82 / 4.00</b> <span style="color:var(--muted)">(3.93 / 4.00 over the last 79.5 credit hours)</span></p>
+        <p><b style="font-weight:600">CGPA 3.82 / 4.00</b> <span style="color:var(--ink-2)">(3.93 / 4.00 over the last 79.5 credit hours)</span></p>
       </div>
     </div>
   </section>
@@ -366,7 +369,7 @@
     <div class="row">
       <div class="meta">Nov 2026</div>
       <div>
-        <h3>IELTS Academic: 7.5 <span style="color:var(--muted);font-weight:400">(CEFR C1)</span></h3>
+        <h3>IELTS Academic: 7.5 <span style="color:var(--ink-2);font-weight:400">(CEFR C1)</span></h3>
         <p class="sub">Listening 8.0 · Reading 8.0 · Writing 6.5 · Speaking 7.0</p>
       </div>
     </div>
