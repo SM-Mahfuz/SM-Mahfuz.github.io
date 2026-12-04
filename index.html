@@ -116,44 +116,61 @@
     width: 1.9rem; height: 1.9rem; display: grid; place-items: center; cursor: pointer; padding: 0;
   }
   .theme-btn:hover { border-color: var(--muted); }
+  .menu-btn {
+    display: none; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0;
+    background: none; border: 1px solid var(--rule); border-radius: 8px; cursor: pointer; color: var(--ink);
+  }
+  .menu-btn svg { width: 1.15rem; height: 1.15rem; overflow: visible; }
+  .menu-btn path { transition: transform .2s, opacity .2s; transform-origin: 12px 12px; }
+  @keyframes drop { from { opacity: 0; transform: translateY(-6px); } }
+  .nav-in { position: relative; }
   .theme-btn svg { width: 0.95rem; height: 0.95rem; }
 
   main { max-width: 52rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
   .nav-role { display: none; }
   .nav-links .extra { display: none; }
 
+  /* ---------- nav colour dots (sidebar + phone menu) ---------- */
+  :root { --d1: #5f8fbf; --d2: #6e9f68; --d3: #c08a45; --d4: #c46e63; --d5: #8a7bc0; }
+  .nav-links a::before {
+    content: ""; display: none; width: 7px; height: 7px; border-radius: 50%;
+    margin-right: 0.7rem; flex-shrink: 0; background: var(--d1); transition: transform .2s;
+  }
+  .nav-links li:nth-child(5n+2) a::before { background: var(--d2); }
+  .nav-links li:nth-child(5n+3) a::before { background: var(--d3); }
+  .nav-links li:nth-child(5n+4) a::before { background: var(--d4); }
+  .nav-links li:nth-child(5n+5) a::before { background: var(--d5); }
+
   /* ---------- left sidebar on wide screens ---------- */
   @media (min-width: 1100px) {
     body { padding-left: 16rem; }
     nav {
       position: fixed; top: 0; bottom: 0; left: 0; width: 16rem;
-      background: linear-gradient(var(--t-sand), var(--t-sand)), var(--bg);
-      backdrop-filter: none; -webkit-backdrop-filter: none;
+      background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none;
       border-bottom: 0; border-right: 1px solid var(--rule);
     }
     nav.scrolled { border-bottom-color: transparent; }
     .nav-in {
       height: 100%; max-width: none; margin: 0;
       flex-direction: column; align-items: stretch; gap: 0;
-      padding: 3rem 1.25rem 2rem 1.5rem; overflow-y: auto;
+      padding: 3rem 1.25rem 2rem 1.75rem; overflow-y: auto;
     }
-    .nav-name { opacity: 1; margin: 0 0 2.25rem 0.5rem; font-size: 1rem; font-weight: 600; letter-spacing: 0.01em; }
+    .nav-name { opacity: 1; margin: 0 0 2.25rem; font-size: 1rem; font-weight: 600; letter-spacing: 0.01em; color: var(--accent); }
     .nav-role { display: block; font-weight: 500; color: var(--ink-2); font-size: 0.75rem; line-height: 1.65; margin-top: 0.5rem; letter-spacing: 0; }
-    .nav-links { flex-direction: column; gap: 0.15rem; }
+    .nav-links { flex-direction: column; gap: 0.1rem; }
     .nav-links .extra { display: list-item; }
     .nav-links a {
-      display: block; padding: 0.5rem 0.75rem; font-size: 0.9375rem; font-weight: 500;
-      color: var(--ink-2); border-radius: 6px; border-left: 3px solid transparent;
-      transition: background-color .15s, color .15s, border-color .15s;
+      display: flex; align-items: center; padding: 0.45rem 0; font-size: 0.9375rem; font-weight: 500;
+      color: var(--ink-2); transition: color .15s;
     }
-    .nav-links a:hover { background: var(--t-sky); color: var(--ink); }
-    .nav-links a.active {
-      text-decoration: none; color: var(--ink); font-weight: 600;
-      background: var(--bg); border-left-color: var(--accent);
-      box-shadow: 0 1px 2px rgba(0,0,0,.06);
-    }
-    .theme-btn { margin: auto 0 0 0.5rem; flex-shrink: 0; background: var(--bg); }
+    .nav-links a::before { display: block; }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-links a:hover::before { transform: scale(1.35); }
+    .nav-links a.active { text-decoration: none; color: var(--accent); font-weight: 600; }
+    .nav-links a.active::before { transform: scale(1.5); }
+    .theme-btn { margin-top: auto; flex-shrink: 0; }
   }
+
 
 
   /* ---------- header ---------- */
@@ -319,7 +336,28 @@
 
   @media (max-width: 760px) {
     .nav-links { display: none; }
-    .nav-name { opacity: 1; }
+    .nav-name { opacity: 1; color: var(--accent); font-weight: 600; }
+    nav { border-bottom-color: var(--rule); }
+    .menu-btn { display: grid; }
+    nav.open .nav-links {
+      display: flex; flex-direction: column; gap: 0;
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: var(--bg); border-bottom: 1px solid var(--rule);
+      padding: 0.5rem 1.5rem 1rem; box-shadow: 0 12px 24px rgba(0,0,0,.08);
+      max-height: calc(100dvh - 3.6rem); overflow-y: auto;
+      animation: drop .2s ease-out;
+    }
+    nav.open .nav-links .extra { display: list-item; }
+    nav.open .nav-links a {
+      display: flex; align-items: center; padding: 0.7rem 0; font-size: 1rem; font-weight: 500;
+      color: var(--ink-2); border-bottom: 1px solid var(--rule);
+    }
+    nav.open .nav-links li:last-child a { border-bottom: 0; }
+    nav.open .nav-links a::before { display: block; }
+    nav.open .nav-links a.active { color: var(--accent); font-weight: 600; text-decoration: none; }
+    nav.open .l1 { transform: translateY(5px) rotate(45deg); }
+    nav.open .l2 { opacity: 0; }
+    nav.open .l3 { transform: translateY(-5px) rotate(-45deg); }
     header.intro { grid-template-columns: 1fr; gap: 1.5rem; }
     header.intro .portrait { width: 11rem; order: -1; }
     .research, .pub, .projects { grid-template-columns: 1fr; }
@@ -342,7 +380,7 @@
 <nav id="nav">
   <div class="nav-in">
     <a class="nav-name" href="#top">S. M. Mahfuz<span class="nav-role">B.Sc. EEE, BUET<br>Adjunct Lecturer, AUST</span></a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="navLinks">
       <li><a href="#education">Education</a></li>
       <li class="extra"><a href="#english">English</a></li>
       <li class="extra"><a href="#coursework">Coursework</a></li>
@@ -354,6 +392,9 @@
       <li class="extra"><a href="#honours">Honours</a></li>
       <li class="extra"><a href="#service">Service</a></li>
     </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+    </button>
     <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
     </button>
@@ -828,6 +869,17 @@
   });
 
   /* ---------- theme ---------- */
+  var menuBtn = document.getElementById('menuBtn'), navEl = document.getElementById('nav');
+  function setMenu(open) {
+    navEl.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  menuBtn.addEventListener('click', function () { setMenu(!navEl.classList.contains('open')); });
+  document.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  document.addEventListener('click', function (e) { if (!navEl.contains(e.target)) setMenu(false); });
+
   document.getElementById('themeBtn').addEventListener('click', function () {
     var root = document.documentElement;
     var dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
