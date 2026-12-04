@@ -450,12 +450,14 @@
 
   <!-- ===================== PROJECTS ===================== -->
   <section id="projects" class="reveal">
-    <h2>Projects <span class="count">04</span></h2>
+    <h2>Projects <span class="count">08</span></h2>
     <div class="filters" role="group" aria-label="Filter projects">
       <button aria-pressed="true" data-filter="all">All</button>
       <button aria-pressed="false" data-filter="analog">RF / Analog</button>
       <button aria-pressed="false" data-filter="digital">Digital / VLSI</button>
+      <button aria-pressed="false" data-filter="power">Power / Machines</button>
       <button aria-pressed="false" data-filter="embedded">Embedded</button>
+      <button aria-pressed="false" data-filter="image">Image processing</button>
     </div>
 
     <div class="projects">
@@ -481,6 +483,54 @@
         <div class="top"><h3>RTL and Physical Design of a TDMA Scheduler</h3><span class="meta">Verilog · Innovus</span></div>
         <p>Four-master bus scheduler with user-defined slot sequences, verified with directed and layered SystemVerilog testbenches and taken through to a routed layout with no timing violations.</p>
         <div class="foot"><button data-gallery="tdma" data-index="0">Figures</button><a href="https://github.com/mahfuzprimo2-rgb/RTL-and-Physical-Design-of-a-TDMA-Scheduler">Report ↗</a></div>
+      </article>
+
+      <article class="project" data-cat="power">
+        <figure class="fig photo">
+          <button data-gallery="bat" data-index="0" aria-label="Open Auto Cut-Off Battery Charger and Smart Level Indicator figures">
+            <img src="img/bat-board.jpg" alt="Hardware build of the battery charger and level indicator" loading="lazy">
+            <span class="badge">5 figures</span>
+          </button>
+        </figure>
+        <div class="top"><h3>Auto Cut-Off Battery Charger and Smart Level Indicator</h3><span class="meta">Arduino · Proteus</span></div>
+        <p>Buck-converter charger for lead-acid and lithium-ion batteries that cuts off automatically when full, with an Arduino-driven LED battery-level display.</p>
+        <div class="foot"><button data-gallery="bat" data-index="0">Figures</button><a href="https://github.com/mahfuzprimo2-rgb/Auto-Cut-Off-Battery-Charger-and-Smart-Battery-Level-Indicator">Report ↗</a></div>
+      </article>
+
+      <article class="project" data-cat="power">
+        <figure class="fig photo">
+          <button data-gallery="lim" data-index="0" aria-label="Open 3-Phase Linear Induction Motor (2- and 4-Pole) figures">
+            <img src="img/lim-stator.jpg" alt="Hand-wound stator of the linear induction motor" loading="lazy">
+            <span class="badge">6 figures</span>
+          </button>
+        </figure>
+        <div class="top"><h3>3-Phase Linear Induction Motor (2- and 4-Pole)</h3><span class="meta">Hardware build</span></div>
+        <p>Built from raw materials: stator laminations from reclaimed E-type transformer cores and hand-wound 22-gauge copper coils, connectable as a 2-pole or 4-pole machine.</p>
+        <div class="foot"><button data-gallery="lim" data-index="0">Figures</button><a href="https://github.com/mahfuzprimo2-rgb/3-Phase-Linear-Induction-Motor-2-Pole-and-4-Pole-">Report ↗</a></div>
+      </article>
+
+      <article class="project" data-cat="digital">
+        <figure class="fig photo">
+          <button data-gallery="pcm" data-index="0" aria-label="Open 3-Bit Pulse Code Modulation System figures">
+            <img src="img/pcm-board.jpg" alt="Breadboard build of the PCM system" loading="lazy">
+            <span class="badge">5 figures</span>
+          </button>
+        </figure>
+        <div class="top"><h3>3-Bit Pulse Code Modulation System</h3><span class="meta">Logic ICs · Proteus</span></div>
+        <p>Complete PCM chain on breadboard: sampling, 3-bit quantization, priority encoding and serial transmission through a shift register, with NRZ line coding.</p>
+        <div class="foot"><button data-gallery="pcm" data-index="0">Figures</button><a href="https://github.com/mahfuzprimo2-rgb/Pulse-Code-Modulation">Report ↗</a></div>
+      </article>
+
+      <article class="project" data-cat="image">
+        <figure class="fig dark">
+          <button data-gallery="mri" data-index="0" aria-label="Open Brain Tumor Detection in MRI Images figures">
+            <img src="img/mri-result.jpg" alt="MRI scan and the segmented tumor mask" loading="lazy">
+            <span class="badge">4 figures</span>
+          </button>
+        </figure>
+        <div class="top"><h3>Brain Tumor Detection in MRI Images</h3><span class="meta">MATLAB</span></div>
+        <p>Threshold segmentation with skull stripping and morphological operations. Detected the tumor in 94.89% of 98 test images, with 84.94% reaching an F1 score above 0.75.</p>
+        <div class="foot"><button data-gallery="mri" data-index="0">Figures</button><a href="https://github.com/mahfuzprimo2-rgb/Brain-Tumor-Detection-in-MRI-Images">Report ↗</a></div>
       </article>
 
       <article class="project" data-cat="embedded">
@@ -525,13 +575,19 @@
   </section>
 
   <!-- ===================== HONOURS ===================== -->
-  <section class="reveal">
-    <h2>Honours &amp; Service</h2>
-    <div class="row"><div class="meta">2025 – 2026</div><div><h3>Technical Coordinator, IEEE EDS BUET Student Branch Chapter</h3></div></div>
-    <div class="row"><div class="meta">May 2025</div><div><h3>Organizing team, EEE Day 2026</h3><p class="sub">EEE Olympiad, Integration BEE, Science Olympiad</p></div></div>
+  <section id="honours" class="reveal">
+    <h2>Honours &amp; Awards</h2>
     <div class="row"><div class="meta">2023</div><div><h3>Dean’s List Scholarship, BUET</h3></div></div>
     <div class="row"><div class="meta">2023, 2024</div><div><h3>University Stipend, BUET</h3></div></div>
-    <div class="row"><div class="meta">2019, 2021</div><div><h3>SSC and HSC Board Scholarships</h3></div></div>
+    <div class="row"><div class="meta">2021</div><div><h3>HSC Board Scholarship</h3></div></div>
+    <div class="row"><div class="meta">2019</div><div><h3>SSC Board Scholarship</h3></div></div>
+  </section>
+
+  <!-- ===================== SERVICE ===================== -->
+  <section id="service" class="reveal">
+    <h2>Leadership &amp; Service</h2>
+    <div class="row"><div class="meta">2025 – 2026</div><div><h3>Technical Coordinator</h3><p class="sub">IEEE EDS BUET Student Branch Chapter</p></div></div>
+    <div class="row"><div class="meta">May 2025</div><div><h3>Organizing Team Member, EEE Day 2026</h3><p class="sub">EEE Olympiad, Integration BEE, Science Olympiad</p></div></div>
   </section>
 
   <footer><span>© 2026 S. M. Mahfuz</span><span>References available on request</span></footer>
@@ -567,6 +623,34 @@
       ['img/tdma-flow.jpg', 'Flow: RTL design, testbench verification, synthesis, physical design.'],
       ['img/tdma-waveform.jpg', 'Simulation waveform for grant sequence 0-1-2-3.'],
       ['img/tdma-timing.jpg', 'Post-route timing summary: zero setup and hold violations.']
+    ]},
+    bat: { title: 'Auto cut-off battery charger', items: [
+      ['img/bat-board.jpg', 'Hardware build: charger, buck converter, relay cut-off and Arduino level indicator.'],
+      ['img/bat-schematic.jpg', 'Full circuit in Proteus: rectifier, PWM generation and buck converter.'],
+      ['img/bat-buck.jpg', 'Buck converter stage with MOSFET switch, inductor and output filter.'],
+      ['img/bat-level.jpg', 'Arduino battery-level indicator: four LEDs show the charge in 25% steps.'],
+      ['img/bat-pwm.jpg', 'Simulated PWM gate signal driving the buck converter.']
+    ]},
+    lim: { title: 'Linear induction motor', items: [
+      ['img/lim-stator.jpg', 'Finished stator: laminated cores with hand-wound three-phase coils.'],
+      ['img/lim-core.jpg', 'Stator core assembled from reclaimed E-type transformer laminations.'],
+      ['img/lim-coil.jpg', 'One of the hand-wound 22-gauge copper coils.'],
+      ['img/lim-winding.jpg', 'Three-phase winding arrangement across the stator slots.'],
+      ['img/lim-poles.jpg', 'Coil connections for 2-pole and 4-pole operation.'],
+      ['img/lim-test.jpg', 'Testing on the lab bench with three-phase supply and meters.']
+    ]},
+    pcm: { title: '3-bit PCM system', items: [
+      ['img/pcm-board.jpg', 'Breadboard stage of the PCM system.'],
+      ['img/pcm-schematic.jpg', 'Complete Proteus schematic: sampler, quantizer, encoder and serial output.'],
+      ['img/pcm-encoder.jpg', '8-to-3 priority encoder truth table used to code the quantized levels.'],
+      ['img/pcm-nrz.jpg', 'Line coding: NRZ-L data with clock and the resulting NRZ-M output.'],
+      ['img/pcm-build.jpg', 'Serial transmission stage built around a 74LS195 shift register.']
+    ]},
+    mri: { title: 'Brain tumor detection', items: [
+      ['img/mri-result.jpg', 'Input MRI slice and the segmented tumor mask.'],
+      ['img/mri-flow.jpg', 'Pipeline: preprocessing, skull stripping, segmentation, morphological operations, yes/no output.'],
+      ['img/mri-skull.jpg', 'Skull stripping: adjusted image, brain shape extraction, edge erosion, skull removed.'],
+      ['img/mri-stages.jpg', 'Main image, enhanced image, final output and tumor mask.']
     ]},
     car: { title: 'Autonomous robotic car', items: [
       ['img/car-grid.jpg', 'Arena as a 6×6 grid: start (green), goal (blue) and obstacles (red).'],
