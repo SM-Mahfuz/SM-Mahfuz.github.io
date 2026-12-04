@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S. M. Mahfuz</title>
+<meta name="description" content="S. M. Mahfuz — Electrical and Electronic Engineering, BUET. Research in ferroelectric devices, RF devices, nanofabrication and semiconductor device physics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f5f0;
+    --ink: #1c1b19;
+    --muted: #6f6b63;
+    --rule: #dcd8cf;
+    --accent: #8a3b12;
+    --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151413;
+      --ink: #e8e4dc;
+      --muted: #9a958b;
+      --rule: #2f2d2a;
+      --accent: #e0915f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.1875rem;
+    line-height: 1.55;
+    font-optical-sizing: auto;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 5.5rem 1.5rem 4rem;
+  }
+  a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; transition: text-decoration-color .15s, color .15s; }
+  a:hover { color: var(--accent); text-decoration-color: currentColor; }
+
+  header h1 {
+    font-weight: 400;
+    font-size: clamp(2.4rem, 6vw, 3.2rem);
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    margin: 0 0 1rem;
+  }
+  .lede { margin: 0 0 1.5rem; max-width: 36rem; }
+  .lede em { color: var(--muted); }
+  .links {
+    font-family: var(--mono);
+    font-size: 0.8125rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  section { margin-top: 3.75rem; }
+  h2 {
+    font-family: var(--mono);
+    font-weight: 500;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    gap: 0 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .row:last-child { margin-bottom: 0; }
+  .when {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--muted);
+    padding-top: 0.4rem;
+    white-space: nowrap;
+  }
+  h3 { font-size: 1.1875rem; font-weight: 500; margin: 0; line-height: 1.35; }
+  .sub { color: var(--muted); font-style: italic; margin: 0.1rem 0 0; }
+  p { margin: 0.5rem 0 0; }
+  ul.points { margin: 0.6rem 0 0; padding-left: 1.1rem; }
+  ul.points li { margin-bottom: 0.35rem; }
+  ul.points li::marker { color: var(--muted); }
+
+  .figures {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    margin: 1.1rem 0 0.4rem;
+  }
+  .figures div { background: var(--bg); padding: 0.8rem 0.9rem; }
+  .figures b { display: block; font-weight: 400; font-size: 1.35rem; letter-spacing: -0.01em; font-variant-numeric: lining-nums tabular-nums; }
+  .figures span { font-family: var(--mono); font-size: 0.6875rem; color: var(--muted); letter-spacing: 0.04em; }
+
+  .tag { font-family: var(--mono); font-size: 0.75rem; margin-left: 0.4rem; white-space: nowrap; }
+  dl.skills { margin: 0; display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.6rem 1.5rem; }
+  dl.skills dt { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); padding-top: 0.4rem; }
+  dl.skills dd { margin: 0; }
+
+  footer {
+    margin-top: 5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--mono);
+    font-size: 0.6875rem;
+    color: var(--muted);
+  }
+
+  @media (max-width: 560px) {
+    main { padding-top: 3.5rem; }
+    body { font-size: 1.0625rem; }
+    .row, dl.skills { grid-template-columns: 1fr; }
+    .when, dl.skills dt { padding-top: 0; margin-bottom: 0.15rem; }
+    dl.skills dd { margin-bottom: 0.6rem; }
+    .figures { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>S. M. Mahfuz</h1>
+    <p class="lede">
+      Electrical engineer from BUET working on semiconductor devices.
+      My thesis work is on AlGaN/GaN HEMTs for mm-wave power amplification.
+      I'm interested in <em>ferroelectric devices, RF devices, nanofabrication</em>
+      and <em>semiconductor device physics</em>.
+    </p>
+    <ul class="links">
+      <li><a href="mailto:s.m.mahfuz.060@gmail.com">s.m.mahfuz.060@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/s-m-mahfuz-38a468393/">LinkedIn</a></li>
+      <li><a href="https://github.com/mahfuzprimo2-rgb">GitHub</a></li>
+      <li>Dhaka, Bangladesh</li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>Research</h2>
+    <div class="row">
+      <div class="when">2025 – 2026</div>
+      <div>
+        <h3>Design and Optimization of AlGaN/GaN HEMT Devices for mm-Wave Applications</h3>
+        <p class="sub">Undergraduate thesis · Supervisor: Prof. Apratim Roy, BUET</p>
+        <ul class="points">
+          <li>Treated vertical 2DEG confinement (buffer spillover) and lateral field crowding at the drain-side gate edge as one coupled design problem.</li>
+          <li>Calibrated a Sentaurus TCAD model of a fabricated 0.2-µm recessed T-gate HEMT to measured I–V and subthreshold leakage.</li>
+          <li>Designed a step-graded AlGaN back-barrier (10→3% Al) that keeps channel confinement while avoiding interfacial electron accumulation and lowering gate capacitance.</li>
+          <li>Used a Ni/Ti dual-metal gate to split the drain-edge field peak: 9.2% higher g<sub>m</sub> with no on-state capacitance penalty.</li>
+          <li>Fitted MVSG compact models in Cadence; harmonic-balance simulation at 35 GHz.</li>
+        </ul>
+        <div class="figures">
+          <div><b>54 → 68.5</b><span>f<sub>T</sub> GHz</span></div>
+          <div><b>103 → 123</b><span>f<sub>max</sub> GHz</span></div>
+          <div><b>280 → 320</b><span>V<sub>BR</sub> V</span></div>
+          <div><b>28.7 → 37.3</b><span>Peak PAE % @ 35 GHz</span></div>
+          <div><b>+9.2%</b><span>g<sub>m</sub></span></div>
+          <div><b>−2.5 dB</b><span>Drive at peak PAE</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publication</h2>
+    <div class="row">
+      <div class="when">Apr 2026</div>
+      <div>
+        <h3><a href="https://ieeexplore.ieee.org/document/11545556">Starlink-Leveraged Low-Cost Mobile IoT Weather Stations: Enhancing Data Resilience for Post-Disaster Recovery</a></h3>
+        <p><b style="font-weight:500">S. M. Mahfuz</b>, Md. Zubaer Hossain, Habiba Akter, Farhan Nadim</p>
+        <p class="sub">IEEE QPAIN 2026, Chattogram, Bangladesh</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="row">
+      <div class="when">2022 – 2026</div>
+      <div>
+        <h3>Bangladesh University of Engineering and Technology</h3>
+        <p class="sub">B.Sc. in Electrical and Electronic Engineering · Major in Electronics and Photonics</p>
+        <p>CGPA 3.82 / 4.00 &nbsp;·&nbsp; 3.93 / 4.00 over the last 79.5 credit hours</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Nov 2026</div>
+      <div>
+        <h3>IELTS Academic: 7.5 <span style="color:var(--muted);font-weight:400">(CEFR C1)</span></h3>
+        <p class="sub">Listening 8.0 · Reading 8.0 · Writing 6.5 · Speaking 7.0</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="row">
+      <div class="when">Jun 2026 – now</div>
+      <div>
+        <h3>Adjunct Lecturer</h3>
+        <p class="sub">Ahsanullah University of Science and Technology</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Nov 2025</div>
+      <div>
+        <h3>Intern</h3>
+        <p class="sub">Prime Silicon Technology (BD) Ltd.</p>
+        <p>VLSI physical design in Cadence Innovus and other industry EDA tools; ASIC design flow.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="row">
+      <div class="when">RF / Analog</div>
+      <div>
+        <h3>Ultra-Wideband Low-Noise Amplifier for Sub-GHz IoT <a class="tag" href="https://github.com/mahfuzprimo2-rgb/Ultra-Wideband-Low-Noise-Amplifier-for-Sub-GHz-IOT-Application">code ↗</a></h3>
+        <p>High-gain, low-noise amplifier designed and simulated in Cadence Virtuoso.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Digital / VLSI</div>
+      <div>
+        <h3>RTL and Physical Design of a TDMA Scheduler <a class="tag" href="https://github.com/mahfuzprimo2-rgb/RTL-and-Physical-Design-of-a-TDMA-Scheduler">code ↗</a></h3>
+        <p>Four-master Verilog scheduler with user-defined sequence control, verified with directed and layered SystemVerilog testbenches.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Embedded</div>
+      <div>
+        <h3>Goal-Oriented Autonomous Robotic Car <a class="tag" href="https://github.com/mahfuzprimo2-rgb/Goal-Oriented-Autonomous-Robotic-Car-with-Obstacle-Avoidance-and-Box-Retrieval-System">code ↗</a></h3>
+        <p>Semi-autonomous car with obstacle avoidance and a servo-driven box-retrieval mechanism, on ESP32-CAM and Arduino MEGA 2560.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Digital logic</div>
+      <div>
+        <h3>Smart Room Security and Automation System <a class="tag" href="https://github.com/mahfuzprimo2-rgb/Digital-Logic-Circuitry-Based-Smart-Room-Security-and-Automation-system">code ↗</a></h3>
+        <p>Door lock built from digital ICs (encoders, shift registers, comparators) with 4-bit password access.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Device / EDA</dt>
+      <dd>Sentaurus TCAD, Silvaco ATLAS, Cadence (Virtuoso, Innovus), MATLAB/Simulink, PSpice, Quartus, Proteus</dd>
+      <dt>Languages</dt>
+      <dd>Verilog, SystemVerilog, C, C++, Python, MATLAB, Assembly</dd>
+      <dt>Hardware</dt>
+      <dd>STM32, ESP32-CAM, ESP8266, Arduino MEGA 2560</dd>
+      <dt>Coursework</dt>
+      <dd>Solid State Devices, Compound Semiconductor Devices, Processing and Fabrication Technology, Optoelectronics, Engineering Electromagnetics, Analog IC Design, VLSI Circuits and Design</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Honours &amp; Service</h2>
+    <div class="row">
+      <div class="when">2025 – 2026</div>
+      <div><h3>Technical Coordinator, IEEE EDS BUET Student Branch Chapter</h3></div>
+    </div>
+    <div class="row">
+      <div class="when">May 2025</div>
+      <div><h3>Organizing team, EEE Day 2026</h3><p class="sub">EEE Olympiad, Integration BEE, Science Olympiad</p></div>
+    </div>
+    <div class="row">
+      <div class="when">2023</div>
+      <div><h3>Dean’s List Scholarship, BUET</h3></div>
+    </div>
+    <div class="row">
+      <div class="when">2023, 2024</div>
+      <div><h3>University Stipend, BUET</h3></div>
+    </div>
+    <div class="row">
+      <div class="when">2019, 2021</div>
+      <div><h3>SSC and HSC Board Scholarships</h3></div>
+    </div>
+  </section>
+
+  <footer>© 2026 S. M. Mahfuz · References available on request</footer>
+
+</main>
+</body>
+</html>
